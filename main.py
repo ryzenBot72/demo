@@ -5,5 +5,11 @@ def show_menu():
     print("3. Add List Item")
     print("4. Save and Exit")
 
+def get_choice():
+    return input("Enter your choice: ")
+
+def get_text():
+    return input("Enter text: ")
+
 def main():
     pass
