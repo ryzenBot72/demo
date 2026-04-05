@@ -12,4 +12,28 @@ def get_text():
     return input("Enter text: ")
 
 def main():
-    pass
+    content = ""
+    while True:
+        show_menu()
+        choice = get_choice()
+
+        if choice == "1":
+            text = get_text()
+            # Call a function to format the text as a heading and add it to content
+
+        elif choice == "2":
+            text = get_text()
+            # Call a function to format the text as bold and add it to content
+
+        elif choice == "3":
+            text = get_text()
+            # Call a function to format the text as a list item and add it to content
+
+        elif choice == "4":
+            # Call a function to save the content to a file
+            print("Exiting program...")
+            break
+
+        else:
+            print("Invalid choice. Try again.")
+main()
