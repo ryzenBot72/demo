@@ -11,6 +11,15 @@ def get_choice():
 def get_text():
     return input("Enter text: ")
 
+def format_heading(text):
+    return "# " + text + "\n"
+
+def format_bold(text):
+    return "**" + text + "**" + "\n"
+
+def format_list(text):
+    return "- " + text + "\n"
+
 def main():
     content = ""
     while True:
@@ -36,4 +45,3 @@ def main():
 
         else:
             print("Invalid choice. Try again.")
-main()
