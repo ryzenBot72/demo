@@ -32,20 +32,22 @@ def main():
 
         if choice == "1":
             text = get_text()
-            # Call a function to format the text as a heading and add it to content
-
+            content += format_heading(text)
+        
         elif choice == "2":
             text = get_text()
-            # Call a function to format the text as bold and add it to content
+            content += format_bold(text)
 
         elif choice == "3":
             text = get_text()
-            # Call a function to format the text as a list item and add it to content
+            content += format_list(text)
 
         elif choice == "4":
-            # Call a function to save the content to a file
+            save_to_file(content)
             print("Exiting program...")
             break
 
         else:
             print("Invalid choice. Try again.")
+
+main()
