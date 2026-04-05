@@ -20,6 +20,10 @@ def format_bold(text):
 def format_list(text):
     return "- " + text + "\n"
 
+def save_to_file(content, filename="README.md"):
+    with open(filename, "w", encoding="utf-8") as f:
+        f.write(content)
+
 def main():
     content = ""
     while True:
